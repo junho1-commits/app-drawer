@@ -373,6 +373,7 @@ mark { background: var(--marker); color: inherit; border-radius: 2px; padding: 0
   --cat-trip: #7A5B17;
   --cat-teacher: #46535D;
   --cat-play: #1D5A7A;
+  --cat-video: #33302B;
   --cat-etc: #6B5A48;
 }
 .chapter--korean, .tab--korean { --c: var(--cat-korean); }
@@ -385,4 +386,5 @@ mark { background: var(--marker); color: inherit; border-radius: 2px; padding: 0
 .chapter--trip, .tab--trip { --c: var(--cat-trip); }
 .chapter--teacher, .tab--teacher { --c: var(--cat-teacher); }
 .chapter--play, .tab--play { --c: var(--cat-play); }
+.chapter--video, .tab--video { --c: var(--cat-video); }
 .chapter--etc, .tab--etc { --c: var(--cat-etc); }
