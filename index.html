@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>준호쌤 앱 서랍</title>
+<meta name="description" content="모덕초 준호쌤이 만든 수업용 웹앱을 교과별로 모아 두었어요.">
+<meta name="theme-color" content="#EEF1EC">
+<meta property="og:title" content="준호쌤 앱 서랍">
+<meta property="og:description" content="모덕초 준호쌤이 만든 수업용 웹앱을 교과별로 모아 두었어요.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='3' y='4' width='20' height='24' rx='2' fill='%231C2B36'/><rect x='23' y='6' width='6' height='6' rx='1.5' fill='%23B23A3A'/><rect x='23' y='13' width='6' height='6' rx='1.5' fill='%232A5F9E'/><rect x='23' y='20' width='6' height='6' rx='1.5' fill='%232E7550'/></svg>">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Do+Hyeon&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#sheet">앱 목록으로 건너뛰기</a>
+
+<header class="top">
+  <h1 class="title">준호쌤 앱 서랍</h1>
+  <p class="lede">모덕초 수업에서 쓰려고 만든 웹앱을 교과별로 꽂아 두었어요. 누르면 새 탭에서 열려요.</p>
+</header>
+
+<div class="finder-wrap">
+  <form class="finder" role="search" onsubmit="return false">
+    <label class="finder-label" for="q">앱 찾기</label>
+    <div class="search">
+      <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+      <input id="q" type="search" name="q" autocomplete="off" spellcheck="false"
+             placeholder="예: 독도, 퀴즈, 드론…" aria-describedby="count">
+      <kbd class="search-key" aria-hidden="true">/</kbd>
+    </div>
+    <fieldset class="filters">
+      <legend class="visually-hidden">조건으로 좁히기</legend>
+      <div class="chips" id="chips"></div>
+    </fieldset>
+    <p class="count" id="count" aria-live="polite">앱 <strong>52개</strong>가 꽂혀 있어요.</p>
+  </form>
+</div>
+
+<div class="binder">
+  <nav class="tabs" aria-label="교과 색인">
+    <ul id="tabs">
+      <li><a class="tab tab--korean" href="#korean"><span>국어·독서</span><span class="tab-count">7</span></a></li>
+      <li><a class="tab tab--math" href="#math"><span>수학</span><span class="tab-count">2</span></a></li>
+      <li><a class="tab tab--social" href="#social"><span>사회·역사</span><span class="tab-count">9</span></a></li>
+      <li><a class="tab tab--science" href="#science"><span>과학</span><span class="tab-count">2</span></a></li>
+      <li><a class="tab tab--coding" href="#coding"><span>코딩·드론</span><span class="tab-count">6</span></a></li>
+      <li><a class="tab tab--arts" href="#arts"><span>예체능·디지털 표현</span><span class="tab-count">7</span></a></li>
+      <li><a class="tab tab--empathy" href="#empathy"><span>장애공감·안전</span><span class="tab-count">4</span></a></li>
+      <li><a class="tab tab--trip" href="#trip"><span>체험학습·여행</span><span class="tab-count">3</span></a></li>
+      <li><a class="tab tab--teacher" href="#teacher"><span>교사 연수·업무</span><span class="tab-count">7</span></a></li>
+      <li><a class="tab tab--play" href="#play"><span>여러 교과 퀴즈·놀이</span><span class="tab-count">2</span></a></li>
+      <li><a class="tab tab--etc" href="#etc"><span>그 밖의 앱</span><span class="tab-count">3</span></a></li>
+    </ul>
+  </nav>
+  <main class="sheet" id="sheet" tabindex="-1">
+    <div id="chapters">
+    <section class="chapter chapter--korean" id="korean" aria-labelledby="h-korean">
+      <div class="chapter-head"><h2 class="chapter-name" id="h-korean">국어·독서</h2><span class="chapter-count">7개</span></div>
+      <ul class="entries">
+        <li data-added="2026-12-07" data-grade="6"><a class="entry" href="https://junho1-commits.github.io/modeok-korean-village/" target="_blank" rel="noopener"><span class="entry-title">모덕 우리말 유람</span><span class="entry-desc">2학기 국어 4단원. 한옥마을을 돌며 우리말 미션을 풀고 여행 도장을 모아요.</span><span class="entry-meta"><span class="label">6학년</span></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-12-07"><a class="entry" href="https://junho1-commits.github.io/hanja-brush-class/" target="_blank" rel="noopener"><span class="entry-title">사자성어 붓글씨 교실</span><span class="entry-desc">아침활동 활동지의 사자성어 20개를 획순대로 보고 한 획씩 따라 써요.</span><span class="entry-meta"></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26" data-grade="6" data-needs="전자칠판"><a class="entry" href="https://junho1-commits.github.io/monkey-flower-shoes-lesson/" target="_blank" rel="noopener"><span class="entry-title">원숭이 꽃신 수업</span><span class="entry-desc">2학기 국어 1단원, 이야기 구조에 맞게 줄거리를 간추리는 전자칠판 수업 자료예요.</span><span class="entry-meta"><span class="label">6학년</span><span class="label">전자칠판용</span></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26" data-grade="6"><a class="entry" href="https://junho1-commits.github.io/virtual-interview-classroom/" target="_blank" rel="noopener"><span class="entry-title">가상 면담 챗봇</span><span class="entry-desc">2학기 국어 2단원. 허팝, 이연복, 손흥민 같은 인물에게 궁금한 점을 묻는 면담 챗봇이에요.</span><span class="entry-meta"><span class="label">6학년</span></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26"><a class="entry" href="https://junho1-commits.github.io/hangul-guardians/" target="_blank" rel="noopener"><span class="entry-title">한글 지킴이</span><span class="entry-desc">한글날 우리말 플래시카드, 개인 퀴즈, 학급 협동 게임을 해요.</span><span class="entry-meta"></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26"><a class="entry" href="https://junho1-commits.github.io/wonder-reading-quiz/" target="_blank" rel="noopener"><span class="entry-title">소설 원더 독서 골든벨</span><span class="entry-desc">소설 《원더》를 읽고 실시간으로 겨루는 독서 골든벨 퀴즈예요.</span><span class="entry-meta"></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26" data-needs="프린터"><a class="entry" href="https://one-page-newspaper-junho.indigo-fern-8151.chatgpt.site" target="_blank" rel="noopener"><span class="entry-title">한 장 신문 아침활동 편집실</span><span class="entry-desc">기사 주소를 넣으면 제목과 사진을 가져와 A4 한 장 신문 PDF로 만들어요.</span><span class="entry-meta"><span class="label">프린터 연결</span></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+      </ul>
+    </section>
+
+    <section class="chapter chapter--math" id="math" aria-labelledby="h-math">
+      <div class="chapter-head"><h2 class="chapter-name" id="h-math">수학</h2><span class="chapter-count">2개</span></div>
+      <ul class="entries">
+        <li data-added="2026-10-26" data-grade="6" data-needs="오프라인"><a class="entry" href="https://junho1-commits.github.io/fraction-division-lab/" target="_blank" rel="noopener"><span class="entry-title">분수의 나눗셈 실험실</span><span class="entry-desc">2학기 수학 1단원을 구체물, 그림, 식, 연습 네 단계로 익혀요. 앱으로 설치하면 인터넷 없이도 돼요.</span><span class="entry-meta"><span class="label">6학년</span><span class="label">인터넷 없이 됨</span></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-12-07" data-needs="크롬북 오프라인"><a class="entry" href="https://junho1-commits.github.io/school-lunch-menu/" target="_blank" rel="noopener"><span class="entry-title">오늘의 급식 메뉴 정하기</span><span class="entry-desc">4,000원 예산 안에서 밥, 국, 반찬을 골라 급식판을 완성하고 그림으로 저장해요.</span><span class="entry-meta"><span class="label">크롬북용</span><span class="label">인터넷 없이 됨</span></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+      </ul>
+    </section>
+
+    <section class="chapter chapter--social" id="social" aria-labelledby="h-social">
+      <div class="chapter-head"><h2 class="chapter-name" id="h-social">사회·역사</h2><span class="chapter-count">9개</span></div>
+      <ul class="entries">
+        <li data-added="2026-10-26" data-grade="6" data-needs="전자칠판"><a class="entry" href="https://junho1-commits.github.io/social-studies-6-2-2/" target="_blank" rel="noopener"><span class="entry-title">시장경제와 국가 간 거래</span><span class="entry-desc">2학기 사회 2단원 수업 자료와 전자칠판용 웹 PPT예요.</span><span class="entry-meta"><span class="label">6학년</span><span class="label">전자칠판용</span></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26" data-grade="6"><a class="entry" href="https://junho1-commits.github.io/reward-simulator/" target="_blank" rel="noopener"><span class="entry-title">학급 보상 시뮬레이터</span><span class="entry-desc">모둠이 예산 15만 원 안에서 학급 보상을 고르며 합리적 선택을 따져 봐요.</span><span class="entry-meta"><span class="label">6학년</span></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26" data-grade="6"><a class="entry" href="https://junho1-commits.github.io/marble/" target="_blank" rel="noopener"><span class="entry-title">교실 속 세계일주</span><span class="entry-desc">세계 지리와 기후를 탐험하는 보드게임이에요.</span><span class="entry-meta"><span class="label">6학년</span></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26"><a class="entry" href="https://find-world.netlify.app/" target="_blank" rel="noopener"><span class="entry-title">지도에서 나라 찾기</span><span class="entry-desc">세계 지도에서 나라 위치를 맞히는 퀴즈예요.</span><span class="entry-meta"></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26" data-grade="5"><a class="entry" href="https://junho1-commits.github.io/korean-history-timeline/" target="_blank" rel="noopener"><span class="entry-title">우리 역사 종합 연표</span><span class="entry-desc">5학년 2학기 사회 역사 단원을 한 장에 담은 연표예요. 큰 종이로 인쇄할 수도 있어요.</span><span class="entry-meta"><span class="label">5학년</span></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26" data-grade="5"><a class="entry" href="https://calm-unicorn-7d2252.netlify.app/" target="_blank" rel="noopener"><span class="entry-title">부산 시간탐험대</span><span class="entry-desc">박물관 유물 사진 퀴즈를 풀고 보상을 모으는 시간 여행 게임이에요.</span><span class="entry-meta"><span class="label">5학년</span></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26"><a class="entry" href="https://junho1-commits.github.io/dokdo-guardians/" target="_blank" rel="noopener"><span class="entry-title">독도 수호대</span><span class="entry-desc">여섯 방을 3D로 돌아다니며 사진과 자료에서 독도 단서를 찾는 게임이에요.</span><span class="entry-meta"></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26"><a class="entry" href="https://tourmaline-clafoutis-556270.netlify.app/" target="_blank" rel="noopener"><span class="entry-title">독도 탐험대</span><span class="entry-desc">단서를 모아 독도 이야기를 발견하는 탐험 학습 앱이에요.</span><span class="entry-meta"></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26" data-grade="3" data-needs="크롬북"><a class="entry" href="https://junho1-commits.github.io/classroom-kiosk/" target="_blank" rel="noopener"><span class="entry-title">우리 동네 키오스크</span><span class="entry-desc">아이스크림 가게, 푸드코트, 기차역 키오스크를 써 보며 불편한 점을 찾아요.</span><span class="entry-meta"><span class="label">3학년</span><span class="label">크롬북용</span></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+      </ul>
+    </section>
+
+    <section class="chapter chapter--science" id="science" aria-labelledby="h-science">
+      <div class="chapter-head"><h2 class="chapter-name" id="h-science">과학</h2><span class="chapter-count">2개</span></div>
+      <ul class="entries">
+        <li data-added="2026-12-07" data-grade="5" data-needs="오프라인"><a class="entry" href="https://junho1-commits.github.io/body-quest/" target="_blank" rel="noopener"><span class="entry-title">몸속 탐험대</span><span class="entry-desc">과학 5-1 「우리 몸의 구조와 기능」을 일곱 기지를 돌며 배우고 스스로 평가해요.</span><span class="entry-meta"><span class="label">5학년</span><span class="label">인터넷 없이 됨</span></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26" data-needs="웹캠"><a class="entry" href="https://meek-lokum-134dda.netlify.app/" target="_blank" rel="noopener"><span class="entry-title">움직임 관찰하기</span><span class="entry-desc">카메라로 물체의 움직임을 관찰해 봐요.</span><span class="entry-meta"><span class="label">웹캠 필요</span></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+      </ul>
+    </section>
+
+    <section class="chapter chapter--coding" id="coding" aria-labelledby="h-coding">
+      <div class="chapter-head"><h2 class="chapter-name" id="h-coding">코딩·드론</h2><span class="chapter-count">6개</span></div>
+      <ul class="entries">
+        <li data-added="2026-10-26"><a class="entry" href="https://junho1-commits.github.io/coding-drone-tutorial/" target="_blank" rel="noopener"><span class="entry-title">코딩드론 조종기 익히기</span><span class="entry-desc">바이로봇 BRC-105 스마트 컨트롤러 사용법을 배워요.</span><span class="entry-meta"></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26"><a class="entry" href="https://junho1-commits.github.io/drone-worksheet/" target="_blank" rel="noopener"><span class="entry-title">코딩드론 학습지</span><span class="entry-desc">BRC-105 조종기 버튼을 하나씩 알아보는 학습지예요.</span><span class="entry-meta"></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26"><a class="entry" href="https://junho1-commits.github.io/coding-drone/" target="_blank" rel="noopener"><span class="entry-title">BRC-105 카드코딩 시뮬레이터</span><span class="entry-desc">코딩드론의 카드 코딩을 화면에서 미리 연습해요.</span><span class="entry-meta"></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26"><a class="entry" href="https://peaceful-cucurucho-8ade74.netlify.app/" target="_blank" rel="noopener"><span class="entry-title">BRC-105 카드코딩 시뮬레이터 (넷리파이판)</span><span class="entry-desc">카드를 끌어 놓아 코딩드론 코드를 짜 봐요.</span><span class="entry-meta"></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26"><a class="entry" href="https://junho1-commits.github.io/brc105-card-coding-simulator/" target="_blank" rel="noopener"><span class="entry-title">BRC-105 카드코딩 연습</span><span class="entry-desc">카드 코딩으로 드론을 움직여 보는 언플러그드 시뮬레이터예요.</span><span class="entry-meta"></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26"><a class="entry" href="https://junho1-commits.github.io/entry-drone/" target="_blank" rel="noopener"><span class="entry-title">코딩드론 엔트리 연습</span><span class="entry-desc">엔트리로 코딩드론을 조종하는 연습을 해요.</span><span class="entry-meta"></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+      </ul>
+    </section>
+
+    <section class="chapter chapter--arts" id="arts" aria-labelledby="h-arts">
+      <div class="chapter-head"><h2 class="chapter-name" id="h-arts">예체능·디지털 표현</h2><span class="chapter-count">7개</span></div>
+      <ul class="entries">
+        <li data-added="2026-12-19" data-needs="크롬북 웹캠 오프라인"><a class="entry" href="https://junho1-commits.github.io/stop-motion-pro/" target="_blank" rel="noopener"><span class="entry-title">모션메이커 Pro</span><span class="entry-desc">크롬북에서 쓰는 스톱모션 스튜디오예요. 어니언 스킨, 크로마키, 효과음, 영상 내보내기까지 로그인 없이 써요.</span><span class="entry-meta"><span class="label">크롬북용</span><span class="label">웹캠 필요</span><span class="label">인터넷 없이 됨</span></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-12-07" data-grade="6"><a class="entry" href="https://junho1-commits.github.io/pirates-ensemble/" target="_blank" rel="noopener"><span class="entry-title">캐러비안의 해적 합주</span><span class="entry-desc">교사 화면의 반 코드로 들어와 반 합주 악보를 함께 봐요.</span><span class="entry-meta"><span class="label">6학년</span></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26" data-needs="메이키메이키"><a class="entry" href="https://junho1-commits.github.io/modeok-samnak-run/" target="_blank" rel="noopener"><span class="entry-title">모덕 달리기</span><span class="entry-desc">삼락 벚꽃길을 달리는 1인·2인 경쟁 게임이에요. 키보드나 메이키 메이키로 달려요.</span><span class="entry-meta"><span class="label">메이키 메이키</span></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26" data-needs="웹캠"><a class="entry" href="https://junho1-commits.github.io/webcam-volleyball/" target="_blank" rel="noopener"><span class="entry-title">웹캠 비치발리볼</span><span class="entry-desc">웹캠이 몸 동작을 알아보는 교실 비치발리볼 게임이에요.</span><span class="entry-meta"><span class="label">웹캠 필요</span></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26" data-needs="웹캠 프린터"><a class="entry" href="https://junho1-commits.github.io/modeok-4cut/" target="_blank" rel="noopener"><span class="entry-title">모덕 네컷</span><span class="entry-desc">웹캠으로 찍고 사진 프린터로 뽑는 모덕초 인생네컷 포토부스예요.</span><span class="entry-meta"><span class="label">웹캠 필요</span><span class="label">프린터 연결</span></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26"><a class="entry" href="https://junho1-commits.github.io/character-prompt-maker/" target="_blank" rel="noopener"><span class="entry-title">AI 캐릭터 프롬프트 만들기</span><span class="entry-desc">여름방학 AI·디지털 특강에서 캔바 AI로 캐릭터를 만들 때 쓰는 프롬프트 도우미예요.</span><span class="entry-meta"></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26"><a class="entry" href="https://junho1-commits.github.io/moduk-character-worksheet/" target="_blank" rel="noopener"><span class="entry-title">나만의 디지털 캐릭터 만들기</span><span class="entry-desc">여름방학 AI·디지털 특강에서 쓰는 캐릭터 활동지예요.</span><span class="entry-meta"></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+      </ul>
+    </section>
+
+    <section class="chapter chapter--empathy" id="empathy" aria-labelledby="h-empathy">
+      <div class="chapter-head"><h2 class="chapter-name" id="h-empathy">장애공감·안전</h2><span class="chapter-count">4개</span></div>
+      <ul class="entries">
+        <li data-added="2026-10-26" data-needs="웹캠"><a class="entry" href="https://junho1-commits.github.io/eye-mouse-classroom/" target="_blank" rel="noopener"><span class="entry-title">눈으로 여는 교실</span><span class="entry-desc">웹캠으로 얼굴 움직임과 시선을 읽어 눈마우스를 체험해요.</span><span class="entry-meta"><span class="label">웹캠 필요</span></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26"><a class="entry" href="https://junho1-commits.github.io/modeok-assistive-tools/" target="_blank" rel="noopener"><span class="entry-title">보조공학 디지털 체험관</span><span class="entry-desc">스마트폰·태블릿의 접근성 기능을 직접 켜 보며 배워요.</span><span class="entry-meta"></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26"><a class="entry" href="https://jazzy-fenglisu-40176e.netlify.app/" target="_blank" rel="noopener"><span class="entry-title">장애공감 프로젝트 방명록</span><span class="entry-desc">장애공감 프로젝트에 마음을 남기는 방명록이에요.</span><span class="entry-meta"></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26" data-needs="전자칠판"><a class="entry" href="https://genuine-sundae-9d9964.netlify.app/" target="_blank" rel="noopener"><span class="entry-title">말벌 안전교실</span><span class="entry-desc">말벌 생태와 벌쏘임 예방·대응을 배우는 안전교육 자료예요.</span><span class="entry-meta"><span class="label">전자칠판용</span></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+      </ul>
+    </section>
+
+    <section class="chapter chapter--trip" id="trip" aria-labelledby="h-trip">
+      <div class="chapter-head"><h2 class="chapter-name" id="h-trip">체험학습·여행</h2><span class="chapter-count">3개</span></div>
+      <ul class="entries">
+        <li data-added="2026-10-26" data-grade="6"><a class="entry" href="https://md-school-trip.netlify.app/" target="_blank" rel="noopener"><span class="entry-title">모덕 수학여행</span><span class="entry-desc">부산 수학여행의 날짜별 일정과 체험 안내를 봐요.</span><span class="entry-meta"><span class="label">6학년</span></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26" data-grade="6"><a class="entry" href="https://junho1-commits.github.io/gamcheon-trip/" target="_blank" rel="noopener"><span class="entry-title">감천문화마을 탐험</span><span class="entry-desc">수학여행 중 감천문화마을을 돌아볼 때 쓰는 안내 앱이에요.</span><span class="entry-meta"><span class="label">6학년</span></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26"><a class="entry" href="https://junho1-commits.github.io/baekje-travel/" target="_blank" rel="noopener"><span class="entry-title">백제 문화유산 2박 3일 여행</span><span class="entry-desc">백제 문화유산을 둘러보는 2박 3일 일정표예요.</span><span class="entry-meta"></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+      </ul>
+    </section>
+
+    <section class="chapter chapter--teacher" id="teacher" aria-labelledby="h-teacher">
+      <div class="chapter-head"><h2 class="chapter-name" id="h-teacher">교사 연수·업무</h2><span class="chapter-count">7개</span></div>
+      <ul class="entries">
+        <li data-added="2026-12-07" data-who="교사"><a class="entry" href="https://junho1-commits.github.io/lesson-analysis/" target="_blank" rel="noopener"><span class="entry-title">수업 분석 도구 모음</span><span class="entry-desc">수업발화분석기, 동기유발분석기, 발화비율분석기를 한곳에 모았어요.</span><span class="entry-meta"><span class="label">교사용</span></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-12-07" data-who="교사"><a class="entry" href="https://junho1-commits.github.io/geumyang-maker-workshop/" target="_blank" rel="noopener"><span class="entry-title">금양초 메이커 연수</span><span class="entry-desc">안티그래비티 AI와 실루엣 커팅기를 활용한 메이커 연수 자료예요.</span><span class="entry-meta"><span class="label">교사용</span></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26" data-who="교사"><a class="entry" href="https://junho1-commits.github.io/antigravity-teacher-workshop/" target="_blank" rel="noopener"><span class="entry-title">안티그래비티 교사 연수</span><span class="entry-desc">안티그래비티로 수업용 앱을 만드는 방법을 안내해요.</span><span class="entry-meta"><span class="label">교사용</span></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26" data-who="교사"><a class="entry" href="https://junho1-commits.github.io/daejeo-ai-workshop/" target="_blank" rel="noopener"><span class="entry-title">대저중앙초 AI·디지털 연수</span><span class="entry-desc">AI·디지털 기술로 수업 자료를 만드는 전학공 연수 자료예요.</span><span class="entry-meta"><span class="label">교사용</span></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26" data-who="교사"><a class="entry" href="https://modeok-floor-plan.netlify.app/" target="_blank" rel="noopener"><span class="entry-title">모덕초 교실 배치도</span><span class="entry-desc">2026학년도 교실 배치도를 고치고 이미지로 저장해요.</span><span class="entry-meta"><span class="label">교사용</span></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26"><a class="entry" href="https://junho1-commits.github.io/modeok-notice-mobile/" target="_blank" rel="noopener"><span class="entry-title">모덕 교육활동</span><span class="entry-desc">모덕초 교육활동 소식을 휴대폰에서 봐요.</span><span class="entry-meta"></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-07-20" data-needs="윈도우" data-who="교사"><a class="entry" href="https://github.com/junho1-commits/educareboard-releases/releases/latest" target="_blank" rel="noopener"><span class="entry-title">에듀케어보드</span><span class="entry-desc">교실 화면에 시간표, 급식, 자리 배치를 띄워 두는 윈도우 프로그램이에요. 내려받아 설치해요.</span><span class="entry-meta"><span class="label">윈도우 프로그램</span><span class="label">교사용</span></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+      </ul>
+    </section>
+
+    <section class="chapter chapter--play" id="play" aria-labelledby="h-play">
+      <div class="chapter-head"><h2 class="chapter-name" id="h-play">여러 교과 퀴즈·놀이</h2><span class="chapter-count">2개</span></div>
+      <ul class="entries">
+        <li data-added="2026-10-26" data-grade="6" data-needs="전자칠판 크롬북"><a class="entry" href="https://junho1-commits.github.io/decimal-division-pokemon/" target="_blank" rel="noopener"><span class="entry-title">포켓몬 학습 모험</span><span class="entry-desc">교사가 수업 방을 열면 학생이 방 코드로 들어와 단원 퀴즈, 협동 레이드, 친구 대전을 해요.</span><span class="entry-meta"><span class="label">6학년</span><span class="label">전자칠판용</span><span class="label">크롬북용</span></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26" data-needs="전자칠판"><a class="entry" href="https://junho1-commits.github.io/edu-quiz-boardgame/" target="_blank" rel="noopener"><span class="entry-title">에듀 퀴즈 보드게임</span><span class="entry-desc">12개 교과 600문항 퀴즈를 풀며 말을 움직이는 교실 보드게임이에요.</span><span class="entry-meta"><span class="label">전자칠판용</span></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+      </ul>
+    </section>
+
+    <section class="chapter chapter--etc" id="etc" aria-labelledby="h-etc">
+      <div class="chapter-head"><h2 class="chapter-name" id="h-etc">그 밖의 앱</h2><span class="chapter-count">3개</span></div>
+      <ul class="entries">
+        <li data-added="2026-10-26"><a class="entry" href="https://wondrous-monstera-001bef.netlify.app/" target="_blank" rel="noopener"><span class="entry-title">우주를 유영하는 고양이</span><span class="entry-desc">우주를 둥둥 떠다니는 고양이를 보여 줘요.</span><span class="entry-meta"></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26"><a class="entry" href="https://voca-g2-38180k.netlify.app/" target="_blank" rel="noopener"><span class="entry-title">고2 영단어</span><span class="entry-desc">고등학교 2학년 영단어를 공부해요.</span><span class="entry-meta"></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li data-added="2026-10-26"><a class="entry" href="https://junho1-commits.github.io/commercial-realestate-master/" target="_blank" rel="noopener"><span class="entry-title">상가투자 마스터 클래스</span><span class="entry-desc">상가 투자 용어와 공식, 금융 계산기를 모았어요.</span><span class="entry-meta"></span><span class="visually-hidden"> (새 탭에서 열림)</span><svg class="entry-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+      </ul>
+    </section>
+    </div>
+    <div class="empty" id="empty" hidden>
+      <p class="empty-text" id="empty-text"></p>
+      <button type="button" class="btn" id="reset">검색어와 조건 지우기</button>
+    </div>
+  </main>
+</div>
+
+<footer class="foot">
+  <p>모덕초등학교 준호쌤이 만들었어요. 고칠 점이나 쓰고 싶은 앱이 있으면 알려 주세요.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
